@@ -2,8 +2,9 @@ name: 刷步数
 
 on:
   schedule:
-    # UTC 08:00 = 北京时间每天 16:00
-    - cron: '0 8 * * *'
+    # 北京时间每天 16:00
+    - cron: '0 16 * * *'
+      timezone: 'Asia/Shanghai'
   workflow_dispatch:
 
 jobs:
